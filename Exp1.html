@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Article Cards</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <img src="https://dev-to-uploads.s3.amazonaws.com/uploads/articles/nfcn6junu8xg5e9910ip.png" 
+             alt="Article List" class="header-image">
+    </header>
+
+    <div class="info-box">
+        <p>Since 2018, DEV has recognized International Women's Day with SheCoded, an initiative encouraging the community to share inspiring stories from women in technology about their journeys, challenges, and achievements. In 2023, this platform evolved into WeCoded, fostering an inclusive space that amplifies the voices of all underrepresented and marginalized individuals in our industry.</p>
+    </div>
+    
+    <main>
+        <div class="loading">Loading articles...</div>
+        <div class="error-message" style="display:none;"></div>
+        <div id="articles-grid"></div>
+    </main>
+
+    <footer>
+        <div class="button-container">
+            <button id="theme-toggle" class="button">Switch to Dark Mode</button>
+            <button id="scrollToTop" class="button">Scroll to Top</button>
+            <a href="https://dev.to/new/wecoded" target="_blank" class="button">Post Your Article</a>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
